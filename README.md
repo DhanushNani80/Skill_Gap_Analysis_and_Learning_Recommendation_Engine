@@ -594,3 +594,5 @@ Historical results are fetched from MongoDB and aggregated into totals, accuracy
 
 DevPulse AI combines web development, database design, analytics, and expert-system concepts into one practical project. It not only evaluates developer knowledge but also gives actionable improvement guidance and tracks growth over time. This makes it a strong, explainable, and demo-friendly full-stack academic project.
 
+#   S k i l l _ G a p _ A n a l y s i s _ a n d _ L e a r n i n g _ R e c o m m e n d a t i o n _ E n g i n e  
+ 
